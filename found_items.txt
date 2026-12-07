@@ -1,0 +1,15 @@
+Item Name: water bottle
+Category: personal belongings
+Colour: blue
+Location Found: college canteen
+Date Found: 30-11-2026
+Contact: 9999999999
+-----------------------------
+Item Name: blue note book
+Item ID: FB001
+Category: stationary
+Colour: blue
+Location Found: library
+Date Found: 05-12-2026
+Contact: 0000099999
+-----------------------------

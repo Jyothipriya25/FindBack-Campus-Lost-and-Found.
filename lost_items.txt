@@ -1,0 +1,15 @@
+Item Name: wallet
+Category: personel belongings
+Colour: black
+Location: college library
+Date: 30-11-2026
+Contact: 9837667123
+-----------------------------
+Item Name: black pen
+Item ID: FB002
+Category: stationary
+Colour: black
+Location: library
+Date: 05-12-2026
+Contact: 9999999999
+-----------------------------
